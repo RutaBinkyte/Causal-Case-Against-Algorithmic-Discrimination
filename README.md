@@ -2,7 +2,7 @@
 
 The Causal Case Against Algorithmic Discrimination: companion notebook
 
-Code for the paper *"The Causal Case Against Algorithmic Discrimination: A Framework for Fairness Audits in Law"* by Ruta Binkyte (DFKI), Ljupcho Grozdanovski (University of Liège), and Sami Zhioua (University of Doha for Science and Technology). Preprint: arXiv:2207.04053.
+Code for the paper *"The Causal Case Against Algorithmic Discrimination: A Framework for Fairness Auditing in Law"* by Ruta Binkyte (DFKI), Ljupcho Grozdanovski (University of Liège), and Sami Zhioua (University of Doha for Science and Technology). Preprint: arXiv:2207.04053.
 
 The single notebook, Mediation_Analysis_for_Fairness_DeltaAlg_Extension.ipynb, reproduces all experiments, estimates, and figures in the paper:
 
